@@ -60,6 +60,6 @@ To calculate the make span of a feasible solution (i.e. the cost) we calculate t
 * wait time = time a machine has to wait for a task with sequence < current task's sequence to be processed 
 * setup time = set up time before processing the current task
 
-For a more detailed description of how this works see the [pseudocode](https://github.com/mcfadd/Job_Shop_Schedule_Problem/wiki/Algorithms#tabu-search) or the [source code](https://github.com/mcfadd/Job_Shop_Schedule_Problem/blob/master/JSSP/solution/makespan.pyx).
+For a more detailed description of how this works see the [pseudocode](https://github.com/mcfadd/Job_Shop_Schedule_Problem/wiki/Algorithms#compute-makespan) or the [source code](https://github.com/mcfadd/Job_Shop_Schedule_Problem/blob/master/JSSP/solution/makespan.pyx).
 
-A schedule for each machine is created by iterating over a solution while adding each job task to an excel worksheet for the machine specified in the operation (row).
+A schedule for each machine is created by iterating over a solution while adding each job task to an excel worksheet for the machine specified in the operation.
