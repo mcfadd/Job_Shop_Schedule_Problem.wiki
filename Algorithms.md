@@ -3,10 +3,10 @@
 This wiki contains descriptions and pseudocode for the core algorithms used in JSSP.
 
 **Contents:**  
-[Generate Random Solution](https://github.com/mcfadd/Job_Shop_Schedule_Problem/wiki/Algorithms/_edit#generate-random-solution)  
-[Compute Makespan](https://github.com/mcfadd/Job_Shop_Schedule_Problem/wiki/Algorithms/_edit#compute-makespan)  
-[Tabu Search](https://github.com/mcfadd/Job_Shop_Schedule_Problem/wiki/Algorithms/_edit#tabu-search)  
-[Genetic Algorithm](https://github.com/mcfadd/Job_Shop_Schedule_Problem/wiki/Algorithms/_edit#genetic-algorithm)
+[Generate Random Solution](https://github.com/mcfadd/Job_Shop_Schedule_Problem/wiki/Algorithms#generate-random-solution)  
+[Compute Makespan](https://github.com/mcfadd/Job_Shop_Schedule_Problem/wiki/Algorithms#compute-makespan)  
+[Tabu Search](https://github.com/mcfadd/Job_Shop_Schedule_Problem/wiki/Algorithms#tabu-search)  
+[Genetic Algorithm](https://github.com/mcfadd/Job_Shop_Schedule_Problem/wiki/Algorithms#genetic-algorithm)
 
 ## Generate Random Solution
 
