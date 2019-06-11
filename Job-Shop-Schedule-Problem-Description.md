@@ -29,34 +29,34 @@ The rows of sequenceDependencyMatrix.csv represent the current job-task in the f
 
 ## Solution Formulation
 
-A solution is formulated as a matrix of operations where an operation is a vector consisting of job id, task id, sequence number, machine for the task to run on, and number of pieces to process. The order of the operations (rows) in the solution matrix determines the order in which the operations are scheduled.
+A solution is formulated as a matrix of operations where an operation is a vector consisting of job id, task id, sequence number, and machine for the task to run on. The order of the operations (rows) in the solution matrix determines the order in which the operations are scheduled.
 
 For example, below is a feasible solution to a problem instance with 3 jobs, and 2 machine.  
-Each row represents an operation in the form [job id, task id, sequence number, machine number, pieces].  
+Each row represents an operation in the form [job id, task id, sequence number, machine number].  
 
 ```python
-[[0, 0, 0, 0, 10],
- [0, 1, 1, 1, 5],
- [1, 0, 0, 1, 8],
- [2, 0, 0, 0, 8],
- [1, 1, 1, 0, 5]]
+[[0, 0, 0, 0],
+ [0, 1, 1, 1],
+ [1, 0, 0, 1],
+ [2, 0, 0, 0],
+ [1, 1, 1, 0]]
 ```
 
 Here is an example of an infeasible solution:
 
 ```python
-[[0, 1, 1, 0, 5],
- [0, 0, 0, 0, 10],
- [1, 0, 0, 1, 8],
- [2, 0, 0, 0, 8],
- [1, 1, 1, 0, 5]]
+[[0, 1, 1, 0],
+ [0, 0, 0, 0],
+ [1, 0, 0, 1],
+ [2, 0, 0, 0],
+ [1, 1, 1, 0]]
 ```
 
 The solution is infeasible because job 0, task 1 with sequence = 1 is scheduled on machine 0 before job 0, task 0 with sequence = 0.
 
 To calculate the make span of a feasible solution (i.e. the cost) we calculate the max of (total run time + total wait time + total setup time) for each machine, where
 
-* run time = task pieces / machine speed
+* run time = time required to process the current task on the assigned machine
 * wait time = time a machine has to wait for a task with sequence < current task's sequence to be processed 
 * setup time = set up time before processing the current task
 
